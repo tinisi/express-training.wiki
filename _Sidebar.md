@@ -1,3 +1,3 @@
-* [Notes Home](notes-Home)
+* [Notes Home]([Notes]-Home)
 * [Notes Second](notes-Second-Page)
 * [Home](Home)
