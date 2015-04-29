@@ -1,3 +1,3 @@
-* [Notes Home](notes-Home.md)
-* [Notes Second](notes-Second-Page.md)
-* [Home](../Home.md)
+* [Notes Home](notes-Home)
+* [Notes Second](notes-Second-Page)
+* [Home](../Home)
