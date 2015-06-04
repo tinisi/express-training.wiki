@@ -13,7 +13,7 @@ In production this code is hosted on Ubuntu Linux servers hosted in the AWS clou
 2. Clone this repo in a folder of your choosing.
 3. [Start support services.](#Start-Support-Services)
 4. Initialize the database.
-5. [Start application the server.](#Start-the-application-server)
+5. [Start application the server.](#start-the-application-server)
 
 ### Set up a Development Environment
 
