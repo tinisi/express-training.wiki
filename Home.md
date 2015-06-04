@@ -3,12 +3,18 @@ Propeller Server
 
 The patient and clinical provider user-interface and API for Propeller Health. Providing JSON directly to the various web clients, currently both the [web portal](https://asthmapolis.jira.com/browse/WEB) and various mobile apps, as well as any other separate projects that consume data via this service. This is part of what is often refered to internally as "webware."
 
-* Overview
-* Quickstart for Developers
-* Shortcuts and aliases
-* Debugging
-* Logging
-* Environment Variables
+---------
+
+Contents:
+
+* [Overview](#overview)
+* [Quickstart for Developers](#quickstart-for-developers)
+* [Shortcuts and Aliases](#shortcuts-and-aliases)
+* [Debugging](#debugging)
+* [Logging](#logging)
+* [Environment Variables](#environment-variables)
+
+---------
 
 ## Overview
 
@@ -88,7 +94,7 @@ From a terminal, at the top of the project directory run this:
 TZ=UTC nodemon app.js | ./node_modules/bunyan/bin/bunyan
 ```
 
-## Shortcuts and aliases
+## Shortcuts and Aliases
 
 Once you are running the server on a daily basis and know what is all involved, you might want to start using some of the script aliases in package.json, look at the scripts object for more details.
 
