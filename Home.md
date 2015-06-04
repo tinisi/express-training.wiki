@@ -60,9 +60,9 @@ Open a Terminal and Start MongoDB:
 mongostart
 ```
 
-**(NOTE: This is a bash alias for `mongod run --config /usr/local/etc/mongod.conf` described in the Mac OS X set up documentation.)**
+_(NOTE: This is a bash alias for `mongod run --config /usr/local/etc/mongod.conf` described in the Mac OS X set up documentation.)_
 
-**(NOTE #2: If you are running an Ubuntu VM you can skip this, mongo should be installed as a service.)**
+_(NOTE #2: If you are running an Ubuntu VM you can skip this, mongo should be installed as a service.)_
 
 In a second terminal, start the redis server
 
