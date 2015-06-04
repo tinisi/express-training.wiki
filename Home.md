@@ -3,16 +3,23 @@ Propeller Server
 
 The patient and clinical provider user-interface and API for Propeller Health. Providing JSON directly to the various web clients, currently both the [web portal](https://asthmapolis.jira.com/browse/WEB) and various mobile apps, as well as any other separate projects that consume data via this service. This is part of what is often refered to internally as "webware."
 
+* Overview
+* Quickstart for Developers
+* Shortcuts and aliases
+* Debugging
+* Logging
+* Environment Variables
+
 ## Overview
 
 In production this code is hosted on Ubuntu Linux servers hosted in the AWS cloud. Our production servers are built and maintained using [Chef](https://www.chef.io/). The details for how the production and QA servers are built and provisioned is **NOT** covered by this documentation. To find out more about those details, [check out the asthmapolis-operations repo](https://github.com/Asthmapolis/asthmapolis-operations).
 
 ## Quickstart for Developers
 
-1. [Set up one of the development environments described above.](#Set-up-a-Development-Environment)
+1. [Set up one of the development environments described above.](#set-up-a-Development-environment)
 2. Clone this repo in a folder of your choosing.
-3. [Start support services.](#Start-Support-Services)
-4. Initialize the database.
+3. [Start support services.](#start-Support-Services)
+4. [Initialize the database.](#initialize-database)
 5. [Start application the server.](#start-the-application-server)
 
 ### Set up a Development Environment
@@ -73,7 +80,7 @@ From a terminal, go to the project directory and run a server init script to gen
 node config/bulk_accounts.js code=demo name=demo input=config/default.csv pass=password
 ```
 
-###Start the application server
+### Start the application server
 
 From a terminal, at the top of the project directory run this:
 
