@@ -73,7 +73,7 @@ From a terminal, go to the project directory and run a server init script to gen
 node config/bulk_accounts.js code=demo name=demo input=config/default.csv pass=password
 ```
 
-### Start the application server
+###Start the application server
 
 From a terminal, at the top of the project directory run this:
 
