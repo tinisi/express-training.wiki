@@ -32,7 +32,7 @@ In production this code is hosted on Ubuntu Linux servers hosted in the AWS clou
 
 #### Option #1 Run Locally on a Mac OS X laptop or workstation
 
-[Mac OS X Detailed Instructions](https://github.com/Asthmapolis/asthmapolis-server/wiki/dev.env-Mac-OS-X-Local.md)
+[Mac OS X Detailed Instructions](https://github.com/Asthmapolis/asthmapolis-server/wiki/dev.env-Mac-OS-X-Local)
 
 This is the most common development environment here at Propeller Health.
 
@@ -60,7 +60,7 @@ Open a Terminal and Start MongoDB:
 mongostart
 ```
 
-_(NOTE: This is a bash alias for `mongod run --config /usr/local/etc/mongod.conf` described in the Mac OS X set up documentation.)_
+_(NOTE: This is a bash alias for `mongod run --config /usr/local/etc/mongod.conf` described in the [Mac OS X set up documentation](https://github.com/Asthmapolis/asthmapolis-server/wiki/dev.env-Mac-OS-X-Local).)_
 
 _(NOTE #2: If you are running an Ubuntu VM you can skip this, mongo should be installed as a service.)_
 
