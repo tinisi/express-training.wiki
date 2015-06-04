@@ -24,7 +24,7 @@ In production this code is hosted on Ubuntu Linux servers hosted in the AWS clou
 
 1. [Set up one of the development environments described above.](#set-up-a-development-environment)
 2. Clone this repo in a folder of your choosing.
-3. [Start support services.](#start-Support-Services)
+3. [Start support services.](#start-support-services)
 4. [Initialize the database.](#initialize-database)
 5. [Start application the server.](#start-the-application-server)
 
