@@ -30,7 +30,7 @@ In production this code is hosted on Ubuntu Linux servers hosted in the AWS clou
 
 ### Set up a Development Environment
 
-#### Option 1) Run Locally on a Mac OS X laptop or workstation
+#### Option #1 Run Locally on a Mac OS X laptop or workstation
 
 [Mac OS X Detailed Instructions](https://github.com/Asthmapolis/asthmapolis-server/wiki/dev.env-Mac-OS-X-Local.md)
 
@@ -40,7 +40,7 @@ The advantages of this set up is that once it is set up it is simple to operate,
 
 A possible disadvantage is that our actual servers are Ubuntu Linux, and installing our dependencies directly on Mac OS X can be hard to wipe and reproduce reliably.
 
-#### Option 2) Run Locally in a VirtualBox VM
+#### Option #2 Run Locally in a VirtualBox VM
 
 [Ubuntu VirtualBox Detailed Instructions](https://github.com/Asthmapolis/asthmapolis-server/wiki/dev.env-Ubuntu-VirtualBox)
 
