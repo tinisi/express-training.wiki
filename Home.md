@@ -22,7 +22,7 @@ In production this code is hosted on Ubuntu Linux servers hosted in the AWS clou
 
 ## Quickstart for Developers
 
-1. [Set up one of the development environments described above.](#set-up-a-Development-environment)
+1. [Set up one of the development environments described above.](#set-up-a-development-environment)
 2. Clone this repo in a folder of your choosing.
 3. [Start support services.](#start-Support-Services)
 4. [Initialize the database.](#initialize-database)
